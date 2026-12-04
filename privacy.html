@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Politique de confidentialité — Gelia Cards (com.geliacards.app)</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b1328;
+        --card: #121d3b;
+        --border: rgba(148, 163, 184, 0.2);
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --soft: #94a3b8;
+        --accent: #10b981;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+        padding: 28px 16px 56px;
+      }
+      .container {
+        max-width: 820px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 32px;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-bottom: 24px;
+        font-size: 13px;
+      }
+      nav a {
+        color: #6ee7b7;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      nav a:hover {
+        text-decoration: underline;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 26px;
+      }
+      .meta {
+        font-size: 13px;
+        color: var(--soft);
+        margin-bottom: 24px;
+      }
+      h2 {
+        margin: 26px 0 10px;
+        font-size: 18px;
+        color: #6ee7b7;
+      }
+      p,
+      li {
+        color: var(--muted);
+        font-size: 15px;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 12px 0;
+        font-size: 14px;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 10px 12px;
+        border: 1px solid var(--border);
+      }
+      th {
+        background: rgba(15, 23, 42, 0.7);
+        color: var(--text);
+      }
+      .callout {
+        padding: 14px 16px;
+        border-radius: 12px;
+        background: rgba(16, 185, 129, 0.1);
+        border: 1px solid rgba(16, 185, 129, 0.3);
+        margin: 18px 0;
+        font-size: 14px;
+      }
+      hr {
+        border: 0;
+        border-top: 1px solid var(--border);
+        margin: 32px 0;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <nav>
+        <a href="./index.html">&larr; Accueil Gelia Cards</a>
+        <a href="./delete-account.html">Suppression de compte &amp; données</a>
+      </nav>
+
+      <h1>Politique de confidentialité — Gelia Cards</h1>
+      <p class="meta">
+        Application : <strong>Gelia Cards — Collect &amp; Swap</strong> (<code>com.geliacards.app</code>)
+        • Dernière mise à jour : 4 décembre 2026
+      </p>
+
+      <h2>1. Éditeur et contact</h2>
+      <p>
+        L'application mobile et Web <strong>Gelia Cards</strong> est éditée par Stéphane Liénard.
+        Pour toute question relative à la protection des données personnelles ou au RGPD, vous
+        pouvez nous contacter par e-mail à l'adresse suivante :
+        <a href="mailto:geliacards@gmail.com" style="color: #93c5fd">geliacards@gmail.com</a>.
+      </p>
+
+      <h2>2. Données collectées et finalités</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Catégorie de données</th>
+            <th>Utilisation dans Gelia Cards</th>
+            <th>Base &amp; caractère</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Adresse e-mail &amp; identifiant compte</strong></td>
+            <td>Authentification, récupération de mot de passe et sauvegarde Cloud.</td>
+            <td>Optionnel (uniquement si vous créez un compte Cloud). Jamais exposé publiquement.</td>
+          </tr>
+          <tr>
+            <td><strong>Pseudo public (display name)</strong></td>
+            <td>Affichage auprès des autres collectionneurs pour les échanges.</td>
+            <td>Modifiable à tout moment depuis votre page Profil.</td>
+          </tr>
+          <tr>
+            <td><strong>Collections &amp; inventaires</strong></td>
+            <td>Suivi de vos cartes/vignettes manquantes, doubles et synchronisation multi-appareils.</td>
+            <td>Stockage local sur l'appareil par défaut ; Cloud si connecté.</td>
+          </tr>
+          <tr>
+            <td><strong>Propositions d'échanges &amp; messages</strong></td>
+            <td>Messagerie directe entre collectionneurs pour convenir d'un échange.</td>
+            <td>Uniquement si vous participez aux échanges Cloud.</td>
+          </tr>
+          <tr>
+            <td><strong>Demandes d'albums</strong></td>
+            <td>Traitement des suggestions de nouveaux albums par l'équipe d'administration.</td>
+            <td>Uniquement si vous soumettez une demande d'album.</td>
+          </tr>
+          <tr>
+            <td><strong>Photos / Caméra (Scanner IA)</strong></td>
+            <td>Reconnaissance ponctuelle des numéros de cartes/vignettes sur votre photo.</td>
+            <td>Optionnel, uniquement sur action explicite de scan. Aucune conservation d'image.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. Stockage local et hors-ligne</h2>
+      <p>
+        Sans compte Cloud, toutes vos collections et préférences restent stockées exclusivement dans
+        la mémoire locale de votre appareil (<code>localStorage</code> WebView). Les exports PDF,
+        Excel (<code>.xlsx</code>) et JSON sont générés localement sur votre téléphone sans envoi à
+        un serveur tiers.
+      </p>
+
+      <h2>4. Sous-traitants techniques et partage</h2>
+      <ul>
+        <li>
+          <strong>Supabase</strong> (authentification &amp; base de données PostgreSQL chiffrée en
+          transit HTTPS/TLS et au repos) pour la synchronisation Cloud et les échanges.
+        </li>
+        <li>
+          <strong>Google OAuth</strong> (uniquement si vous choisissez « Continuer avec Google »).
+        </li>
+        <li>
+          <strong>Google Gemini API</strong> (uniquement si l'option Scanner IA est activée et lors
+          d'un scan photo) : l'image est transmise de manière éphémère pour extraire la liste des
+          cartes détectées et n'est pas archivée par Gelia Cards.
+        </li>
+      </ul>
+      <p>
+        Gelia Cards ne vend, ne loue et ne cède jamais vos données personnelles à des tiers ou
+        courtiers en données.
+      </p>
+
+      <h2>5. Conservation et suppression immédiate</h2>
+      <div class="callout">
+        Vos données Cloud sont conservées tant que votre compte reste actif. Vous pouvez supprimer
+        définitivement votre compte et l'intégralité de vos données associées à tout moment depuis
+        l'application (<strong>Profil &rarr; Zone sensible &rarr; Supprimer définitivement mon compte</strong>).
+        La suppression est <strong>immédiate (délai de rétention : 0 jour)</strong>.
+        Consultez la procédure complète sur
+        <a href="./delete-account.html" style="color: #6ee7b7; font-weight: 700"
+          >la page dédiée à la suppression de compte</a
+        >.
+      </div>
+
+      <h2>6. Sécurité &amp; Public des mineurs</h2>
+      <p>
+        Les communications avec nos serveurs utilisent systématiquement le protocole HTTPS (TLS) et
+        des contrôles d'accès par ligne (Row Level Security). L'adresse e-mail des utilisateurs
+        n'est jamais publiée dans les données publiques d'échange.
+      </p>
+
+      <hr />
+
+      <h2>English Summary (Google Play Review)</h2>
+      <p>
+        <strong>Gelia Cards</strong> (<code>com.geliacards.app</code>) works offline using local
+        device storage by default. Creating a Cloud account is optional and stores your email (private),
+        display name, synced card collections, trade proposals/messages, and album requests securely
+        on Supabase. Camera access is optional and only used on-demand when scanning cards; photos are
+        not retained by Gelia Cards. Data is transmitted over HTTPS and is never sold. Users can
+        permanently and immediately delete their account and all associated Cloud data directly inside
+        the app under <em>Profile &rarr; Sensitive Zone &rarr; Delete account</em>, or follow the
+        instructions at <a href="./delete-account.html" style="color: #93c5fd">delete-account.html</a>.
+        Contact: <a href="mailto:geliacards@gmail.com" style="color: #93c5fd">geliacards@gmail.com</a>.
+      </p>
+    </main>
+  </body>
+</html>

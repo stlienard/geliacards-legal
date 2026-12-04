@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Suppression de compte — Gelia Cards (com.geliacards.app)</title>
+    <style>
+      :root {
+        color-scheme: dark;
+        --bg: #0b1328;
+        --card: #121d3b;
+        --border: rgba(148, 163, 184, 0.2);
+        --text: #f1f5f9;
+        --muted: #cbd5e1;
+        --soft: #94a3b8;
+        --danger: #fb7185;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+        padding: 28px 16px 56px;
+      }
+      .container {
+        max-width: 780px;
+        margin: 0 auto;
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 20px;
+        padding: 32px;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        margin-bottom: 24px;
+        font-size: 13px;
+      }
+      nav a {
+        color: #6ee7b7;
+        text-decoration: none;
+        font-weight: 600;
+      }
+      nav a:hover {
+        text-decoration: underline;
+      }
+      h1 {
+        margin: 0 0 6px;
+        font-size: 26px;
+        color: var(--danger);
+      }
+      .meta {
+        font-size: 13px;
+        color: var(--soft);
+        margin-bottom: 24px;
+      }
+      h2 {
+        margin: 26px 0 10px;
+        font-size: 18px;
+        color: #f8fafc;
+      }
+      p,
+      li {
+        color: var(--muted);
+        font-size: 15px;
+      }
+      ol,
+      ul {
+        padding-left: 20px;
+      }
+      .steps {
+        background: rgba(15, 23, 42, 0.72);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 18px 22px;
+      }
+      .warning {
+        padding: 14px 16px;
+        border-radius: 12px;
+        background: rgba(244, 63, 94, 0.12);
+        border: 1px solid rgba(244, 63, 94, 0.35);
+        margin: 18px 0;
+        font-size: 14px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 12px 0;
+        font-size: 14px;
+      }
+      th,
+      td {
+        text-align: left;
+        padding: 10px 12px;
+        border: 1px solid var(--border);
+      }
+      th {
+        background: rgba(15, 23, 42, 0.7);
+      }
+    </style>
+  </head>
+  <body>
+    <main class="container">
+      <nav>
+        <a href="./index.html">&larr; Accueil Gelia Cards</a>
+        <a href="./privacy.html">Politique de confidentialité</a>
+      </nav>
+
+      <h1>Suppression de compte &amp; des données — Gelia Cards</h1>
+      <p class="meta">
+        Application : <strong>Gelia Cards — Collect &amp; Swap</strong> (<code>com.geliacards.app</code>)
+        • Délai de rétention après confirmation : <strong>0 jour (suppression immédiate)</strong>
+      </p>
+
+      <h2>1. Supprimer votre compte directement dans l'application (recommandé)</h2>
+      <div class="steps">
+        <ol>
+          <li>Ouvrez l'application <strong>Gelia Cards</strong> sur votre appareil Android.</li>
+          <li>Accédez à l'onglet <strong>Profil</strong> (page d'accueil ou barre de navigation).</li>
+          <li>Faites défiler jusqu'à la section <strong>Zone sensible</strong>.</li>
+          <li>
+            Appuyez sur <strong>Supprimer définitivement mon compte</strong>.
+          </li>
+          <li>
+            Choisissez si vous souhaitez également effacer vos collections locales sur cet appareil,
+            saisissez le mot <code>SUPPRIMER</code>, puis validez en appuyant sur
+            <strong>Confirmer la suppression</strong>.
+          </li>
+        </ol>
+      </div>
+
+      <div class="warning">
+        <strong>Effacement immédiat et irréversible :</strong> dès la confirmation, vos sessions sont
+        révoquées et toutes vos données serveur sont supprimées instantanément sans période de
+        rétention cachée.
+      </div>
+
+      <h2>2. Données supprimées vs données conservées</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Donnée</th>
+            <th>Action effectuée</th>
+            <th>Conservation résiduelle</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Compte d'authentification (e-mail, identifiant, jetons)</td>
+            <td>Supprimé définitivement de Supabase Auth</td>
+            <td>Aucune (0 jour)</td>
+          </tr>
+          <tr>
+            <td>Profil utilisateur (<code>user_profiles</code>, pseudo)</td>
+            <td>Supprimé définitivement</td>
+            <td>Aucune (0 jour)</td>
+          </tr>
+          <tr>
+            <td>Collections synchronisées (<code>user_cloud_collections</code>)</td>
+            <td>Supprimées définitivement</td>
+            <td>Aucune (0 jour)</td>
+          </tr>
+          <tr>
+            <td>Propositions d'échanges &amp; messages associés</td>
+            <td>Supprimés définitivement</td>
+            <td>Aucune (0 jour)</td>
+          </tr>
+          <tr>
+            <td>Demandes d'albums &amp; compteurs Scanner IA</td>
+            <td>Supprimés définitivement</td>
+            <td>Aucune (0 jour)</td>
+          </tr>
+          <tr>
+            <td>Collections locales sur votre téléphone</td>
+            <td>Supprimées si l'option est cochée (ou lors de la désinstallation)</td>
+            <td>Uniquement sur votre appareil si décochée</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. Vous avez déjà désinstallé l'application ?</h2>
+      <p>
+        Si vous avez désinstallé Gelia Cards et ne souhaitez pas réinstaller l'application pour
+        utiliser le bouton intégré, vous pouvez réinstaller temporairement l'application et vous
+        connecter pour effectuer la suppression en 1 minute, ou envoyer une demande manuelle de
+        suppression par e-mail en indiquant l'adresse associée à votre compte :
+        <a href="mailto:geliacards@gmail.com" style="color: #93c5fd">geliacards@gmail.com</a>.
+      </p>
+
+      <hr style="border: 0; border-top: 1px solid rgba(148, 163, 184, 0.2); margin: 28px 0" />
+      <p style="font-size: 13px; color: var(--soft)">
+        <strong>English note (Google Play):</strong> Open <em>Gelia Cards &rarr; Profile &rarr;
+        Sensitive Zone &rarr; Delete account</em>, type <code>SUPPRIMER</code>, and confirm. All
+        server-side account data (auth user, profile, cloud collections, trade proposals, messages,
+        and album requests) is permanently erased immediately with 0-day retention. Support email:
+        <a href="mailto:geliacards@gmail.com" style="color: #93c5fd">geliacards@gmail.com</a>.
+      </p>
+    </main>
+  </body>
+</html>
